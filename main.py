@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """Restart Required popup entry program for make.fun.
 
-Version 3, waiting priced: the update has sat at 98% since
-Tuesday, and the popup itemizes the remaining 2% as the user's
-patience. Two numbers argue with each other — the download
-finished days ago; the wait is the product.
+Version 1 revised, restore betrayal: the popup promises every
+open app will reopen, then names the one exception — the app
+holding the unsaved work, redescribed as "not responding".
+Revised after the local check asked for a second write: the
+promise and its exception now sit in separate clauses so the
+exception lands as the punchline.
 """
 
 LINE = (
-    "Restart now: the update is 98% downloaded and has been "
-    "since Tuesday; the last 2% is your patience."
+    "Restart to finish installing: your open apps will reopen, "
+    "except the one with the unsaved work, which we will describe "
+    "as \"not responding.\""
 )
 
 
