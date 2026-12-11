@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
 """Restart Required popup entry program for make.fun.
 
-Version 2, hostage button: the popup announces a ten-minute
-countdown and confesses that its own "Remind me later" button
-is decorative. The interface admits the choice it offers was
-never real; the honesty is the joke.
+Version 3, waiting priced: the update has sat at 98% since
+Tuesday, and the popup itemizes the remaining 2% as the user's
+patience. Two numbers argue with each other — the download
+finished days ago; the wait is the product.
 """
 
 LINE = (
-    "Your computer will restart in 10 minutes. The \"Remind me "
-    "later\" button is decorative; it has never once reminded "
-    "anyone later."
+    "Restart now: the update is 98% downloaded and has been "
+    "since Tuesday; the last 2% is your patience."
 )
 
 
