@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
 """Restart Required popup entry program for make.fun.
 
-Version 1, restore betrayal: the popup promises every open app
-will reopen, then names the one exception — the app holding the
-unsaved work, redescribed as "not responding". The promise and
-its exception argue with each other inside one sentence.
+Version 2, hostage button: the popup announces a ten-minute
+countdown and confesses that its own "Remind me later" button
+is decorative. The interface admits the choice it offers was
+never real; the honesty is the joke.
 """
 
 LINE = (
-    "Restart to finish installing: your open apps will reopen, "
-    "except the one with the unsaved work, which we will describe "
-    "as \"not responding.\""
+    "Your computer will restart in 10 minutes. The \"Remind me "
+    "later\" button is decorative; it has never once reminded "
+    "anyone later."
 )
 
 
