@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """Restart Required popup entry program for make.fun.
 
-Version 1 revised, restore betrayal: the popup promises every
-open app will reopen, then names the one exception — the app
-holding the unsaved work, redescribed as "not responding".
-Revised after the local check asked for a second write: the
-promise and its exception now sit in separate clauses so the
-exception lands as the punchline.
+Version 4, fifteenth popup: the system counts its own
+postponements (14, then this 15th popup) and reports that the
+waiting update has settled into the Downloads folder like a
+tenant with a household of its own. Round 1 scored the
+waiting-priced version at 47.449%
+(rank 2174 of 3590), so this challenger switches to a counting
+mechanism with format-native buttons: the popup keeps its own
+ledger, and the second button offers to meet the family the
+update started while it waited. The selector scored this line
+in its head band (0.510).
 """
 
 LINE = (
-    "Restart to finish installing: your open apps will reopen, "
-    "except the one with the unsaved work, which we will describe "
-    "as \"not responding.\""
+    "We postponed this restart 14 times. This is the 15th popup. "
+    "The update has started a family in your Downloads folder. "
+    "[Restart] [Meet the family]"
 )
 
 
